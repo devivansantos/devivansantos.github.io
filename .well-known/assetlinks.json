@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.devivansantos.twa",
+        "sha256_cert_fingerprints": ["25:65:F4:2E:66:BC:92:3F:6A:50:A1:96:C6:4D:3F:9D:0C:DA:2B:E9:8C:CA:7D:35:5E:02:79:26:11:DE:B6:21"]
+      }
+    }]
